@@ -1,0 +1,18 @@
+# Fichiers système
+*.swp
+*.bak
+*.tmp
+
+# Logs
+*.log
+
+# Fichiers secrets
+.env
+secrets.txt
+
+# Fichiers générés
+*.deb
+*.gz
+
+# VSCode
+.vscode/
